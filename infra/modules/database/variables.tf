@@ -1,29 +1,16 @@
 variable "db_name" {
-  description = "The name of the database to create"
-  type        = string
-  default     = "securefiles"
+  type = string
 }
-
 variable "db_username" {
-  description = "Master username for the database"
-  type        = string
-  sensitive   = true
-  default     = "admin"
+  type = string
 }
-
 variable "db_password" {
-  description = "Master password for the database"
-  type        = string
-  sensitive   = true
-  default     = "ChangeMe123!"
+  type      = string
+  sensitive = true
 }
-
 variable "subnet_ids" {
-  description = "List of subnet IDs for the DB subnet group"
-  type        = list(string)
+  type = list(string)
 }
-
 variable "vpc_id" {
-  description = "VPC ID where the DB will be deployed"
-  type        = string
+  type = string
 }

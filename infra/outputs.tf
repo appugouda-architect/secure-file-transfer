@@ -3,10 +3,21 @@ output "vpc_id" {
 }
 
 output "s3_bucket" {
-  value = module.storage.bucket_name
+  value = module.s3_bucket.bucket_name
 }
 
-# output "db_endpoint" {
-#   value = module.database.db_endpoint
-# }
+output "ecr_repo_url" {
+  value = module.ecr.repo_url
+}
 
+output "db_endpoint" {
+  value = module.database.db_endpoint
+}
+
+output "sqs_queue_url" {
+  value = module.sqs.queue_url
+}
+
+output "alb_dns" {
+  value = module.compute.alb_dns
+}

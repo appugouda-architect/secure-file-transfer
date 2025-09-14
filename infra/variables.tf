@@ -1,41 +1,25 @@
 variable "aws_region" {
   description = "AWS region"
+  type        = string
   default     = "ap-south-1"
 }
 
 variable "project" {
-  description = "Project name"
-  default     = "secure-file-transfer"
+  type    = string
+  default = "secure-file-transfer"
 }
 
 variable "env" {
-  description = "Environment (dev/staging/prod)"
-  default     = "dev"
-}
-
-variable "vpc_cidr" {
-  description = "VPC CIDR block"
-  default     = "10.0.0.0/16"
-}
-
-variable "db_name" {
-  description = "Database name"
-  default     = "sftdb"
+  type    = string
+  default = "dev"
 }
 
 variable "db_username" {
-  description = "Database username"
-  default     = "sftdbuser"
-  sensitive   = true
+  type    = string
+  default = "admin"
 }
 
 variable "db_password" {
-  description = "Database password"
-  default     = "sftdbpassword"
-  sensitive   = true
-}
-
-variable "bucket_name" {
-  description = "S3 bucket name"
-  default     = "sft-bucket-alpha"
+  type      = string
+  sensitive = true
 }
