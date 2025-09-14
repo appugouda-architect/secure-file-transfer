@@ -1,0 +1,8 @@
+aws_region  = "ap-south-1"
+db_username = "admin"
+db_password = "changeme123"
+bucket_name = "sft-bucket-alpha"
+project     = "secure-file-transfer"
+env         = "dev"
+vpc_cidr    = "10.0.0.0/16"
+db_name     = "sftdb"
